@@ -34,5 +34,5 @@ public class WorkshopRegistration
     This feild stores a users if they need a laptop
     e.g. "does user require a laptop?" Y/N
     */
-  public bool RequresLaptop { get; set; }
+  public bool RequiresLaptop { get; set; }
 }
