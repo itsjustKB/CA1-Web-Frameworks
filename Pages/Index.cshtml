@@ -59,4 +59,20 @@
         <span asp-validation-for="Input.Workshop" 
               class="text-danger"></span>     
     </div>
+
+    <div class="form-check mb-3">
+
+        <input asp-for="Input.RequiresLaptop"
+               class="form-check-label" />
+
+        <label asp-for="Input.RequiresLaptop"
+               class="form-check-label">
+               I requre a Laptop  
+        </label> 
+                          
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Register
+    </button>
 </form>
