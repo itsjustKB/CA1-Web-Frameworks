@@ -5,6 +5,14 @@ using Registration = global::WorkshopRegistration.Models.WorkshopRegistration;  
 // identification of where the class belongs
 namespace WorkshopRegistration.Pages;
 
+/*
+this code creates a collection of objects,
+loads the saved registration when it is opened,
+Checks if file exits, reads the file, converts 
+JSON line in the file back into C#, then adds 
+the retrieved objects back into the collection
+*/
+
 // this method creates a new class
 public class RegistrationModel : PageModel
 {
