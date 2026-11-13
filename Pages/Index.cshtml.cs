@@ -6,6 +6,7 @@ using Registration = WorkshopRegistration.Models.WorkshopRegistration; // Allows
 // identification of where the class belongs
 namespace WorkshopRegistration.Pages;
 
+// this method creates a new class
 public class IndexModel : PageModel
 {
     private readonly IWebHostEnvironment _environment;
@@ -18,7 +19,7 @@ public class IndexModel : PageModel
     [BindProperty]  // tells ASP.NET to bind submitted values to the propety
     public Registration Input { get; set; } = new();
     public Registration? SubmittedRegistration { get; set;}
-    
+
     public async Task<IActionResult> OnPostAsync()
     {
         // 1 Validates the submitted information

@@ -4,7 +4,7 @@ using System.ComponentModel.DataAnnotations;
 // identification of where the class belongs 
 namespace WorkshopRegistration.Models;
 
-// Creates a registartion class
+// this method creates a new class
 public class WorkshopRegistration
 {
     /*

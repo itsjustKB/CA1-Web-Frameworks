@@ -1,9 +1,11 @@
-using System.Text.Json;
-using Microsoft.AspNetCore.Mvc.RazorPages;
-using Registration = global::WorkshopRegistration.Models.WorkshopRegistration;
+using System.Text.Json;                                                         // Converts reigistarion object to JSON
+using Microsoft.AspNetCore.Mvc.RazorPages;                                      // Provides Razor Pages functionality
+using Registration = global::WorkshopRegistration.Models.WorkshopRegistration;  // Allows me to use registration class.
 
+// identification of where the class belongs
 namespace WorkshopRegistration.Pages;
 
+// this method creates a new class
 public class RegistrationModel : PageModel
 {
     private readonly IWebHostEnvironment _environment;
@@ -13,11 +15,13 @@ public class RegistrationModel : PageModel
         _environment = environment;
     }
 
+    //1 Creates a collection capable of holding multiple registration objects.
     public List<Registration> Registrations { get; set; }
         = new();
 
      public string? ReadError { get; set; }
 
+     //2 Loads the saved registrations when the organiser opens the page.
      public async Task OnGetAsync()
     {
         string folderPath = Path.Combine(
@@ -30,6 +34,7 @@ public class RegistrationModel : PageModel
             "registrations.jsonl"
         ); 
 
+        //3 Checks whether the registration file exists.
         if (!System.IO.File.Exists(filePath))
         {
             return;
@@ -47,9 +52,11 @@ public class RegistrationModel : PageModel
                     continue;
                 }
 
+                //4 Converts each JSON line back into a C# registration object.
                 var registration =
                     JsonSerializer.Deserialize<Registration>(line);
 
+                //5 Adds the retrieved object to the collection.    
                 if (registration != null)
                 {
                     Registrations.Add(registration);

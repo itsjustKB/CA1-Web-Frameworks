@@ -21,13 +21,12 @@
         <input asp-for="Input.FirstName"
                class="form-control"
                placeholder="Enter your first name" />        
-
-    // This displays an error message if the first-name field fails validation.           
+         
     <span asp-validation-for="Input.FirstName"
-          class="text-danger"></span>
+          class="text-danger"></span>          // This displays an error message if the first-name field fails validation.  
 
 
-    </div>
+    </div>                                     // end of div
 
     <div class="mb-3">
         <label asp-for="Input.Age"
