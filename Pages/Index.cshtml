@@ -41,4 +41,22 @@
         <span asp-validation-for="Input.Age"
               class="text-danger"></span>       
     </div>
+
+    <div class="mb-3">
+        <label asp-for="Input.Workshop"
+               class="form-label"></label>
+
+        <select asp-for="Input.Workshop"
+                class="form-select">
+
+            <option value="">Choose a WorkShop</option>
+            <option value="C# Programming">C# Programming</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Database Fundamentals">Database Fundamentals</option>             
+                
+        </select>
+
+        <span asp-validation-for="Input.Workshop" 
+              class="text-danger"></span>     
+    </div>
 </form>
