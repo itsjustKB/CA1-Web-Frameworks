@@ -4,3 +4,30 @@
 @{
     ViewData["Title"] = "Saved Registrations";
 }
+
+<h1>Saved Workshop Registrations</h1>
+
+@if (Model.ReadError != null)
+{
+    <div class="alert alert-danger">
+        @Model.ReadError
+    </div>
+}
+
+@if (Model.Registrations.Count == 0)
+{
+    <p>No registrations have been saved yet.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Age</th>
+                <th>Workshop</th>
+                <th>Requires Laptop</th>
+            </tr>
+        </thead>
+    </table>
+}
