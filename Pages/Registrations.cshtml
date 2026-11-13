@@ -29,5 +29,20 @@ else
                 <th>Requires Laptop</th>
             </tr>
         </thead>
+
+        <tbody>
+
+            @foreach (var registrations in Model.Registrations)
+            {
+                <tr>
+                    <td>@registrations.FirstName</td>
+                    <td>@registrations.Age</td>
+                    <td>@registrations.Workshop</td>
+                    <td>
+                        @(registrations.RequiresLaptop ? "Yes" : "No")
+                    </td>
+                </tr>
+            }
+        </tbody>
     </table>
 }
