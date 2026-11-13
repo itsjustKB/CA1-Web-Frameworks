@@ -76,3 +76,35 @@
         Register
     </button>
 </form>
+
+@if (Model.SubmittedRegistration != null)
+{
+    <div class="alert alet-success mt-4">
+
+        <h3>Registration Succesful!</h3>
+
+        <p>
+            First Name:
+            @Model.SubmittedRegistration.FirstName
+        </p>
+
+        <p>
+            Age:
+            @Model.SubmittedRegistration.Age
+        </p>
+
+        <p>
+            Workshop:
+            @Model.SubmittedRegistration.Workshop
+        </p>
+
+        <p>
+            Requires laptop:
+            @(Model.SubmittedRegistration.RequiresLaptop ? "Yes" : "No")
+        </p>
+    </div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
