@@ -1,27 +1,28 @@
-﻿@page
-@model WorkshopRegistration.Pages.IndexModel
+﻿@page                                         // tells the ASP.Net that this file is a Razor page
+@model WorkshopRegistration.Pages.IndexModel  // connects back to the pervious C# class
 
 @{
     ViewData["Title"] = "WorkShop Registration";
 }
 
-<h1>WorkShop Registration</h1>
+<h1>WorkShop Registration</h1>                // This creates a heading tag
+<p>Please enter your details to register.</p> // This creates a paragraph tag
 
-<p>Please enter your details to register.</p>
-
-<form method ="post">
+<form method ="post">                         // creates form, telling browser to submit info using POST.
 
     <div asp-validation-summary="ModelOnly"
-        class="text-danger"></div>
-    
+        class="text-danger"></div> 
+                  
     <div class="mb-3">
         <label asp-for="Input.FirstName"
-               class="form-label"></label>
+               class="form-label"></label>     // asp-for - connects the input.Firstname into a C# property 
+    
 
         <input asp-for="Input.FirstName"
                class="form-control"
                placeholder="Enter your first name" />        
 
+    // This displays an error message if the first-name field fails validation.           
     <span asp-validation-for="Input.FirstName"
           class="text-danger"></span>
 
@@ -46,9 +47,11 @@
         <label asp-for="Input.Workshop"
                class="form-label"></label>
 
+        // this creates a dropdown connected to the WorkShop property
         <select asp-for="Input.Workshop"
                 class="form-select">
 
+            // the user can choose one of these available options
             <option value="">Choose a WorkShop</option>
             <option value="C# Programming">C# Programming</option>
             <option value="Web Development">Web Development</option>
@@ -62,8 +65,10 @@
 
     <div class="form-check mb-3">
 
+        // This connects the checkbox to the Boolean property
+        // the value could be either true or false
         <input asp-for="Input.RequiresLaptop"
-               class="form-check-label" />
+               class="form-check-label" />       
 
         <label asp-for="Input.RequiresLaptop"
                class="form-check-label">
@@ -72,11 +77,15 @@
                           
     </div>
 
+    // this is a button, used to take you to the Registration page
     <button type="submit" class="btn btn-primary">
         Register
     </button>
 </form>
 
+// This is a conditonal statement, it tells
+// Razor to only display the confirmed
+// sections if Registration objects exists
 @if (Model.SubmittedRegistration != null)
 {
     <div class="alert alet-success mt-4">
