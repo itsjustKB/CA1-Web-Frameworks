@@ -19,10 +19,7 @@ C:\Users\User\WorkshopRegistration\bin\Debug\net10.0\WorkshopRegistration.pdb
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
-C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\scopedcss\bundle\WorkshopRegistration.styles.css
-C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\scopedcss\projectbundle\WorkshopRegistration.bundle.scp.css
-C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\f223sazu97-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\ci0k71fxh8-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\r7tb5cbwlo-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\im8d395wu3-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -84,8 +81,6 @@ C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\x3dpvajjjb-{0}-2
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\knjpe80pdj-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\pcmpc90ufo-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\22m78med2z-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\5bp40pc92x-{0}-q7jvstg9i0-q7jvstg9i0.gz
-C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\qdg91i1kpn-{0}-q7jvstg9i0-q7jvstg9i0.gz
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\staticwebassets.development.json
@@ -96,3 +91,4 @@ C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\refint\WorkshopRegistration
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\WorkshopRegistration.pdb
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\WorkshopRegistration.genruntimeconfig.cache
 C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\ref\WorkshopRegistration.dll
+C:\Users\User\WorkshopRegistration\obj\Debug\net10.0\compressed\f223sazu97-{0}-u4qstkkd6n-u4qstkkd6n.gz
